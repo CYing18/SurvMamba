@@ -1,10 +1,10 @@
 # SurvMamba
 
-SurvMamba is a multi-grained multimodal state-space model for discrete-time survival prediction from whole-slide-image patch features and RNA expression.
+Survmamba: State space model with multi-grained multi-modal interaction for survival prediction
 
 ## Requirements
 
-The bundled Mamba implementation requires Linux, an NVIDIA GPU, CUDA, and a CUDA-enabled PyTorch installation. Create a Conda environment, then install the PyTorch build appropriate for the target CUDA version before installing the remaining packages.
+Create a Conda environment, then install the PyTorch build appropriate for the target CUDA version before installing the remaining packages.
 
 ```bash
 conda create -n survmamba python=3.10 -y
@@ -41,7 +41,7 @@ python train.py \
   --output-dir outputs/tcga_example
 ```
 
-Use `--fold 0` through `--fold 4` to run one fold at a time. Each fold writes `best.pt`, `last.pt`, and `metrics.jsonl` to a separate directory. Splits are patient-level to avoid placing slides from the same patient in both training and validation sets.
+
 
 ## Citation
 
